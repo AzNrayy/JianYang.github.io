@@ -1,0 +1,259 @@
+/* colors */
+:root {
+    --primarybackground-color: seashell;
+    --secondarybackground-color: linen;
+    --font-color: BurlyWood;
+    --header-color: midnightblue;
+    --font-color2: darkgrey;
+    --linkbackgroundclr: tan;
+    --linkbackgroundclr2: darkgrey;
+    --linkactiveclr: bisque;
+    --linkfontclr: white;
+    --bodyclr: gray;
+    --altbackground-color: #E3DB9D;
+    --secondaryaltbackground-color: #D6CD72;
+    --altfont-color: #7A776D;
+
+
+
+}
+#about {
+    background-color: var(--secondarybackground-color);
+
+}
+
+#skills {
+    background-color: var(--secondarybackground-color);
+}
+
+
+h2,h3,h4,h5{
+    font-family: 'Cambria, Cochin', Georgia, Times, 'Times New Roman', serif;
+    color: var(--font-color);
+}
+
+
+h1 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: var(--header-color);
+}
+
+
+button {
+    font-size: 120%;
+    color: var(--linkfontclr);
+    cursor: pointer;
+    background-color: var(--linkbackgroundclr2);
+    border: 80cap;
+    transition: transform 0.6s ease;
+
+}
+
+button:hover{
+    background-color: var(--linkbackgroundclr);
+    text-decoration: underline;
+    transform: scale(1.2)
+
+
+}
+
+/* Background overall */
+body {
+    background-color: var(--primarybackground-color);
+    color: var(--font-color2);
+}
+
+a:link, a:visited{
+    text-decoration: none ;
+    background-color: var(--linkbackgroundclr2);
+    color: var(--linkfontclr);
+    border-radius: 4px;
+
+}
+
+a:hover, a:active {
+    background-color: var(--linkbackgroundclr);
+    color: var(--linkactiveclr);
+    text-decoration: underline;
+}
+
+/* Navigation Bar */
+nav ul {
+    list-style-type: none;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    font-size: 110%;
+
+}
+nav li a {
+    padding: 16px;
+    display: flex;
+    margin: 5px 5px;
+}
+
+/* Animation for footer */
+.footerimage:hover  {
+    animation: spins 1.75s linear infinite
+}
+
+@keyframes spins {
+    from{
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* Footer */
+.footer {
+    display:flex;
+    color: var(--header-color);
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+}
+.footerimage {
+    width: 40px;
+    height: 40px;
+    max-width: 100%;
+}
+
+/* About page */
+#about p {
+    color: var(--bodyclr);
+    font-size: x-large;
+}
+
+.aboutimg {
+    width: 200px; 
+    display: flex;
+    max-width: 100%;
+}
+
+.aboutimg2 {
+    width: 200px; 
+    display: flex;
+    max-width: 100%;
+}
+
+
+/* Mission Page */
+#mission p {
+    color: var(--bodyclr);
+    font-size: x-large;
+
+}
+
+/* Header */
+header {
+  text-align: center;
+}
+
+.headerimg, .header {
+    display: inline-block;
+    vertical-align: middle;
+    gap: 120px;
+}
+
+
+.header {
+    font-size: 200%;
+}
+
+.headerimg {
+    width: 120px; 
+    height: 120px;
+    max-width: 100%;
+}
+
+/* Skills Page */
+.skillsimg2 {
+    width:  288px; 
+    height: 288px; 
+    vertical-align:top;
+    max-width: 100%;
+    display: flex;
+
+}
+.skillsimg {
+    width:  288px; 
+    height: 288px; 
+    vertical-align:top;
+    max-width: 100%;
+    display: flex;
+}
+ol {
+    color: var(--font-color2);
+    font-size: 120%;
+
+}
+
+/* Mobile */
+@media screen and (min-width: 600px) {
+body{
+font-size: 14px;
+background-color: var(--primarybackground-color);
+}
+.nav{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.skilllist {
+    display: grid;
+    grid-template-columns: auto auto auto; 
+    gap: 30px;
+}
+}
+
+
+/* Tablet */
+@media screen and (min-width: 768px) and (orientation: portrait) {
+body {
+background-color: var(--secondaryaltbackground-color);
+color: var(--altfont-color);
+font-size: medium
+}
+.class {
+    display: flex; 
+    justify-content: start;
+    height: 60vh;
+
+} 
+.nav
+{
+    flex-direction: row;
+    align-items: center;
+}
+}
+
+
+/* Desktop */
+@media screen and (min-width: 1024px) and (orientation: landscape) {
+body {
+background-color: var(--altbackground-color);
+color: var(--altfont-color);
+font-size: large;
+}
+.nav{
+    flex-direction: row;
+    align-items: center;
+}
+.class {
+    display: flex; 
+    align-items: start;
+    height: 60vh;
+    gap: 20px;
+    
+}
+.skilllist {
+    display: grid;
+    grid-template-columns: auto auto auto; 
+    gap: 30px;
+}
+}
+
